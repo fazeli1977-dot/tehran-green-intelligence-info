@@ -142,7 +142,8 @@ save credentials or source satellite rasters.
 ## Source code and deployment
 
 This repository is a public, documentation-only overview. The application
-source code is maintained separately in a private repository and is not
-included here. A public deployment would require a hosting provider, securely
+source code is maintained separately in the public
+[tehran-green-intelligence](https://github.com/fazeli1977-dot/tehran-green-intelligence)
+repository and is not included here. A public deployment would require a hosting provider, securely
 configured USGS credentials if automatic downloads are required, persistent
 storage for analysis history, and an appropriate access-control policy.
